@@ -25,12 +25,18 @@ optional arguments:
 As an example, let's open a ssh to localhost :
 
 ----
-
-
+  $ ssh localhost
+    # change term
+  $ ps au | grep 'ssh locahost'
+user      26725  0.0  0.1   5256  4968 pts/6    S+   09:20   0:00 ssh localhost
 
   $ sudo haystack --pid 26725 sslsnoop.ctypes_openssh.session_state search > instance.pickled
   $ sudo haystack --pid 26725 sslsnoop.ctypes_openssh.session_state refresh 0xb8b70d18 > instance.pickled
   $ sudo haystack --pid 26725 your_ctypes_Structure search > instance.pickled
+----
+You also can have a human readable version of that 
+----
+  $ sudo haystack --string --pid 26725 sslsnoop.ctypes_openssh.session_state search > instance.text
 ----
 
 
