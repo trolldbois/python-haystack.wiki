@@ -1,8 +1,8 @@
-`
-jal@skippy:~$ haystack --help
-usage: StructFinder [-h] [--string] [--debug] [--interactive] [--nommap]
-                    (--pid PID | --memfile MEMFILE)
-                    structType {search,refresh} ...
+>
+>$ haystack --help
+>usage: StructFinder [-h] [--string] [--debug] [--interactive] [--nommap]
+>                    (--pid PID | --memfile MEMFILE)
+>                    structType {search,refresh} ...
 
 Parse memory structs and pickle them.
 
