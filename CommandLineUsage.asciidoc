@@ -4,13 +4,6 @@ usage: StructFinder [-h] [--string] [--debug] [--interactive] [--nommap]
                     (--pid PID | --memfile MEMFILE)
                     structType {search,refresh} ...
 
-----
-
->$ haystack --help
->usage: StructFinder [-h] [--string] [--debug] [--interactive] [--nommap]
->                    (--pid PID | --memfile MEMFILE)
->                    structType {search,refresh} ...
-
 Parse memory structs and pickle them.
 
 positional arguments:
@@ -27,11 +20,17 @@ optional arguments:
   --nommap           disable mmap()-ing
   --pid PID          Target PID
   --memfile MEMFILE  Use a memory dump instead of a live process ID
+----
+
+As an example, let's open a ssh to localhost :
+
+----
 
 
 
+  $ sudo haystack --pid 26725 sslsnoop.ctypes_openssh.session_state search > instance.pickled
   $ sudo haystack --pid 26725 sslsnoop.ctypes_openssh.session_state refresh 0xb8b70d18 > instance.pickled
+  $ sudo haystack --pid 26725 your_ctypes_Structure search > instance.pickled
+----
 
-  $ sudo haystack --pid 26725 <your ctypes Structure > search > instance.pickled
-`
 
