@@ -1,12 +1,17 @@
-[[CommandLine usage]]
+[[CommandLineUsage]]
+
 [[GUI usage]]
+
 [[Dumpfile format]]
 
+[[Extensions]]
+
 Run in a python script :
+----
 >>> import haystack
 >>> haystack.findStruct( pid , 'ctypes.c_int')
 >>> haystack.findStruct( pid , 'ctypes_example.big_struct')
-
+----
 
 
 not so FAQ :
