@@ -5,8 +5,11 @@ In Q4 2016, reddit finally helped me identify the relevant academic field. below
   Keywords:  
 
 * Laika: Digging For Data Structures, 2008  
-  Keywords:  
-  Similarity in malware  
+  Keywords: Bayesian unsupervised learning, typed pointer  
+  Parse the whole memory pages without precise identification of memory chunks. Basic type heuristics. Introduce the indea of typed pointer, where same-size records with pointers values in same offset would probably be the same type.  
+  Applied to malware triage using bayesian learning.  
+  ****NB: Concept tested in haystack circa 2011-2012 ****
+  ***TODO: look for follow-ups. heap walker anyone ?***
 
 * SigGraph: Brute Force Scanning of Kernel Data Structure Instances Using Graph-based Signatures, 2011  
   Keywords: data structure isomorphism, signature creation, Kernel rootkit detection, kernel version inference  
