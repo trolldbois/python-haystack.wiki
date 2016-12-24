@@ -24,6 +24,12 @@ In Q4 2016, reddit finally helped me identify the relevant academic field. below
 
 
 # Identification of data structures in dynamic execution of samples
+* ASI: Aggregate Structure Identiﬁcation and its Application to Program Analysis, 1999
+  Keywords:  
+  Label known typed structures from known function signatures
+
+* VSA: Value Set analysis ?
+
 * RDS: Recursive data structure proﬁling, 2005  
   Keywords: profiling, shape graph analysis, Allocation dynamic analysis  
   It creates a graph of relation between records based on pointer values.
@@ -35,12 +41,17 @@ In Q4 2016, reddit finally helped me identify the relevant academic field. below
 
 * Rewards: Automatic reverse engineering of data structures from binary execution, 2010  
   Keywords:  
+  Builds on ASI ?
 
 * Howard: a dynamic excavator for reverse engineering data structures, 2011  
-  Keywords:  
+  Keywords: allocation dynamic analysis,  
+  Analysis access pattern to determine field size. Uses allocation-locality, types sink and typed pointer to type records. Array detection using loop unrolling and access analysis (linked list {prev,next} pointers).
+Generation of new debug symbols. Based on KLEE for instrumentation. Focus of work seems to be performance and memory protection.
+  ***NB: CodeSurfer/x86 is a combination of VSA and ASI.***
+
 
 * MemPick: High-Level Data Structure Detection in C/C++ Binaries, 2013  
-  Keywords: Shape analysis, Allocation dynamic analysis, overlay  
+  Keywords: Shape analysis, allocation dynamic analysis, overlay  
   Uses Intel PIN to instrument allocation primitives. Creates a graph based on pointer values? Type analysis. Overlays detection. Classify linked list, trees shapes. Performance assessment of tree usage.  
 Overall, conclusion seems focused on detection of linked list structures (hint at performance domain).  
 
