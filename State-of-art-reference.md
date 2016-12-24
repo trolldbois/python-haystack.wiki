@@ -5,46 +5,51 @@ In Q4 2016, reddit finally helped me identify the relevant academic field. below
   Keywords: Bayesian unsupervised learning, typed pointer  
   Parse the whole memory pages without precise identification of memory chunks. Basic type heuristics. Introduce the indea of typed pointer, where same-size records with pointers values in same offset would probably be the same type.  
   Applied to malware triage using bayesian learning.  
-  ****NB: Concept tested in haystack circa 2011-2012 ****
+  ***NB: Concept tested in haystack circa 2011-2012***  
   ***TODO: look for follow-ups. heap walker anyone ?***
 
 * SigGraph: Brute Force Scanning of Kernel Data Structure Instances Using Graph-based Signatures, 2011  
   Keywords: data structure isomorphism, signature creation, Kernel rootkit detection, kernel version inference  
   Detection of kernel structures in memory dump. Compiler based approach. Generate signatures based on source code (AST).  
-  ****NB: Concept very similar to haystack ****
+  ***NB: Concept very similar to haystack***  
 
 
 * KOP
 * MAS  
   Microsoft efforts at rootkit detection in kernel memory dumps. Massive data source.
+Based on known type definition.
 
 # Identification of type in (static|dynamic) reverse analysis of samples
 * TIE: Principled reverse engineering of types in binary programs, 2011  
-  Keywords: Type reconstruction, code analysus  
-
+  Keywords: Type reconstruction, code analysis, constraint solving  
+  Apply constraints to variables and record members based on code semantics. Turn constraints into types.
 
 # Identification of data structures in dynamic execution of samples
 * ASI: Aggregate Structure Identiﬁcation and its Application to Program Analysis, 1999
-  Keywords:  
-  Label known typed structures from known function signatures
+  Keywords: atomisation of aggregates  
+  Itemize the members of structures by analysis of access patterns.
 
 * VSA: Value Set analysis ?
 
 * RDS: Recursive data structure proﬁling, 2005  
   Keywords: profiling, shape graph analysis, Allocation dynamic analysis  
   It creates a graph of relation between records based on pointer values.
-  ***Note: I'm not sure I understand the finality of using dynamic analysis for this*** 
+  ***Note: I'm not sure I understand the finality of using dynamic analysis for this***
 
 * DDT: design and evaluation of a dynamic program analysis for optimizing data structure usage, 2009  
   Keywords: data structure identification, Allocation dynamic analysis, interface detection, memory graph  
   Create a memory graph. Takes into account the allocation-site to type a memory chunk. Allow performance analysis of linked data structure (lists, tree).
 
 * Rewards: Automatic reverse engineering of data structures from binary execution, 2010  
-  Keywords:  
+  Keywords: allocation dynamic analysis, type sink, memory graph   
   Builds on ASI ?
+  Infer primitive data types in static code section. Using semantics to infer record type argument of known function.
+Resolve variable type live and offline based on type propagation.
+  Relies on C, python and Intel PIN.
+  Can be applied to a memory dump (binary in dump)
 
 * Howard: a dynamic excavator for reverse engineering data structures, 2011  
-  Keywords: allocation dynamic analysis,  
+  Keywords: allocation dynamic analysis, type sink, array detection 
   Analysis access pattern to determine field size. Uses allocation-locality, types sink and typed pointer to type records. Array detection using loop unrolling and access analysis (linked list {prev,next} pointers).
 Generation of new debug symbols. Based on KLEE for instrumentation. Focus of work seems to be performance and memory protection.
   ***NB: CodeSurfer/x86 is a combination of VSA and ASI.***
