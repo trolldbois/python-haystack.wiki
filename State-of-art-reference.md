@@ -13,9 +13,15 @@ In Q4 2016, reddit finally helped me identify the relevant academic field. below
   Detection of kernel structures in memory dump. Compiler based approach. Generate signatures based on source code (AST).  
   ****NB: Concept very similar to haystack ****
 
+
 * KOP
 * MAS  
   Microsoft efforts at rootkit detection in kernel memory dumps. Massive data source.
+
+# Identification of type in (static|dynamic) reverse analysis of samples
+* TIE: Principled reverse engineering of types in binary programs, 2011  
+  Keywords: Type reconstruction, code analysus  
+
 
 # Identification of data structures in dynamic execution of samples
 * RDS: Recursive data structure proﬁling, 2005  
@@ -30,9 +36,6 @@ In Q4 2016, reddit finally helped me identify the relevant academic field. below
   Keywords:  
 
 * Howard: a dynamic excavator for reverse engineering data structures, 2011  
-  Keywords:  
-
-* TIE: Principled reverse engineering of types in binary programs, 2011  
   Keywords:  
 
 * MemPick: High-Level Data Structure Detection in C/C++ Binaries, 2013  
