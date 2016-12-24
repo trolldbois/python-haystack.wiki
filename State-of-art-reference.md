@@ -1,9 +1,6 @@
 In Q4 2016, reddit finally helped me identify the relevant academic field. below is a short list of what I found and find relevant.
 
 # Identification of data structure in memory dump of executed sample
-* RDS: Recursive data structure proﬁling, 2005  
-  Keywords:  
-
 * Laika: Digging For Data Structures, 2008  
   Keywords: Bayesian unsupervised learning, typed pointer  
   Parse the whole memory pages without precise identification of memory chunks. Basic type heuristics. Introduce the indea of typed pointer, where same-size records with pointers values in same offset would probably be the same type.  
@@ -21,6 +18,11 @@ In Q4 2016, reddit finally helped me identify the relevant academic field. below
   Microsoft efforts at rootkit detection in kernel memory dumps. Massive data source.
 
 # Identification of data structures in dynamic execution of samples
+* RDS: Recursive data structure proﬁling, 2005  
+  Keywords: profiling, shape graph analysis, Allocation dynamic analysis  
+  It creates a graph of relation between records based on pointer values.
+  ***Note: I'm not sure I understand the finality of using dynamic analysis for this*** 
+
 * DDT: design and evaluation of a dynamic program analysis for optimizing data structure usage, 2009  
   Keywords:  
 
