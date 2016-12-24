@@ -30,7 +30,8 @@ In Q4 2016, reddit finally helped me identify the relevant academic field. below
   ***Note: I'm not sure I understand the finality of using dynamic analysis for this*** 
 
 * DDT: design and evaluation of a dynamic program analysis for optimizing data structure usage, 2009  
-  Keywords:  
+  Keywords: data structure identification, Allocation dynamic analysis, interface detection, memory graph  
+  Create a memory graph. Takes into account the allocation-site to type a memory chunk. Allow performance analysis of linked data structure (lists, tree).
 
 * Rewards: Automatic reverse engineering of data structures from binary execution, 2010  
   Keywords:  
