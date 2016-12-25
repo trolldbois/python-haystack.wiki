@@ -13,6 +13,11 @@ In Q4 2016, reddit finally helped me identify the relevant academic field. below
   Detection of kernel structures in memory dump. Compiler based approach. Generate signatures based on source code (AST).  
   ***NB: Concept very similar to haystack***  
 
+* DIMSUM
+* ARTISTE
+* sigpath
+  *** very similar to haystack***
+* MACE
 
 * KOP
 * MAS  
