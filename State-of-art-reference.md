@@ -1,4 +1,6 @@
-In Q4 2016, reddit finally helped me identify the relevant academic field. below is a short list of what I found and find relevant.
+In Q4 2016, reddit finally helped me identify the relevant academic field. below is a short list of what I found and find relevant.  
+
+As of 2016, the state of art is best described by [Lin, Zhiqiang, Juan Caballero, IMDEA Software Institute](https://software.imdea.org/~juanca/papers/types_csur16.pdf)
 
 # Identification of data structure in memory dump of executed sample
 * Laika: Digging For Data Structures, 2008  
