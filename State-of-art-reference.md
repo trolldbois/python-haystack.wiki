@@ -16,6 +16,12 @@ As of 2016, the state of art is best described by [Lin, Zhiqiang, Juan Caballero
   ***NB: Concept very similar to haystack***  
 
 * DIMSUM
+  Keywords: unmapped memory, probabilistic inference, freed data recovery.  
+  Recovery of data structures from unmapped memory(Linux, Android), post process termination remnants. No mappings information required. Search for known structure definitions.  
+  Probabilistic inference and constraint solving.
+  Use primitive, pointer, structural, same-page, semantic, and staged constraints.  
+  *** check constraint algo for float/double and pointer/same page constraints.***  
+
 * ARTISTE
 * sigpath
   *** very similar to haystack***
