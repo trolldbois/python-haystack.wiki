@@ -8,29 +8,43 @@ As of 2016, the state of art is best described by [Lin, Zhiqiang, Juan Caballero
   Parse the whole memory pages without precise identification of memory chunks. Basic type heuristics. Introduce the indea of typed pointer, where same-size records with pointers values in same offset would probably be the same type.  
   Applied to malware triage using bayesian learning.  
   ***NB: Concept tested in haystack circa 2011-2012***  
-  ***TODO: look for follow-ups. heap walker anyone ?***
+  ***TODO: look for follow-ups. heap walker anyone ? Sigpath, ***
 
 * SigGraph: Brute Force Scanning of Kernel Data Structure Instances Using Graph-based Signatures, 2011  
   Keywords: data structure isomorphism, signature creation, Kernel rootkit detection, kernel version inference  
   Detection of kernel structures in memory dump. Compiler based approach. Generate signatures based on source code (AST).  
-  ***NB: Concept very similar to haystack***  
+  ***NB: Concept very similar to haystack but in kernel space***  
 
-* DIMSUM
+* DIMSUM: Discovering Semantic Data of Interest from Un-mappable Memory with Confidence (2012)
   Keywords: unmapped memory, probabilistic inference, freed data recovery.  
   Recovery of data structures from unmapped memory(Linux, Android), post process termination remnants. No mappings information required. Search for known structure definitions.  
   Probabilistic inference and constraint solving.
   Use primitive, pointer, structural, same-page, semantic, and staged constraints.  
-  *** check constraint algo for float/double and pointer/same page constraints.***  
+  *** Todo: check constraint algo for float/double and pointer/same page constraints.***  
 
-* ARTISTE
-* sigpath
-  *** very similar to haystack***
-* MACE
+
+* sigpath: A Memory Graph Based Approach for Program Data Introspection and Modication
+  Keywords: path signature, sequence of snapshots, read and write, game hacking, memory graphing, structural memory diffing 
+  Generate memory walking paths to efficiently locate specific data structure in subsequent execution.  
+  Use process allocation metadata to extract allocation chunks.  
+  *** similar to haystack-watch ***
+
+* MACE: High-Coverage and Robust Memory Analysis For Commodity Operating Systems
+  Keywords: kernel structures, rootkits detection. 
+  Limit constraints to pointers, on purpose. Full structure reverse graph of kernel objects.  
+  Type inference on pointer field and function pointers.  
+  First generation graph model, from known memory baseline, then applies to same-os target snapshot.  
+  Probabilistic model allows for wrong pointer values.  
+  Is there a public volatility module ?  
+  Can be applied in volatility to detect hidden object, hooked pointers.  
+  Could be interesting to bind MACE to libvirt for real time analysis.  
+  *** vaguely similar to haystack 2012 pointer signature but in kernel space + known definitions as anchor points***
 
 * KOP
 * MAS  
-  Microsoft efforts at rootkit detection in kernel memory dumps. Massive data source.
-Based on known type definition.
+  Microsoft efforts at rootkit detection in kernel memory dumps.  
+  Massive data source.  
+  Based on known type definition. See MACE and Siggraph.
 
 # Identification of type in (static|dynamic) reverse analysis of samples
 * TIE: Principled reverse engineering of types in binary programs, 2011  
@@ -43,6 +57,11 @@ Based on known type definition.
   Itemize the members of structures by analysis of access patterns.
 
 * VSA: Value Set analysis ?
+
+* Daikon: The Daikon system for dynamic detection of likely invariants
+  Keywords: value set analysis, signature creation.  
+  Could potentially be used for constraints generation.  
+
 
 * RDS: Recursive data structure proﬁling, 2005  
   Keywords: profiling, shape graph analysis, Allocation dynamic analysis  
@@ -67,6 +86,9 @@ Resolve variable type live and offline based on type propagation.
 Generation of new debug symbols. Based on KLEE for instrumentation. Focus of work seems to be performance and memory protection.
   ***NB: CodeSurfer/x86 is a combination of VSA and ASI.***
 
+* ARTISTE: Automatic Generation of Hybrid Data Structure Signatures from Binary Code Executions (2012)
+  Keywords: type reversing/structure signature, shape analysis, type sink, dynamic analysis.  
+  Reverse structure type/signature based on memory shape analysis and dynamic analysis.  
 
 * MemPick: High-Level Data Structure Detection in C/C++ Binaries, 2013  
   Keywords: Shape analysis, allocation dynamic analysis, overlay  
